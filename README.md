@@ -55,7 +55,8 @@ externals:
 Or copy the `LibForeverFactions` folder from a
 [release](https://github.com/Danpiel/LibForeverFactions/releases) zip. The zip also works as an addon
 of its own (`Interface\AddOns\LibForeverFactions`). When several addons carry copies, the newest one
-loaded wins: its data is the one everybody sees.
+loaded wins: its data is the one everybody sees. Every release
+is on [CurseForge](https://www.curseforge.com/wow/addons/libforeverfactions) too.
 
 ```lua
 local LFF = LibStub("LibForeverFactions-1.0")

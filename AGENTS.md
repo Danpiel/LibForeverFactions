@@ -90,4 +90,6 @@ data is CC BY 4.0: credit Efficient Games, https://efficient.games). The names a
 - The data comes only from the sources [NOTICE.md](NOTICE.md) lists.
 - Files use LF line endings, no BOM.
 - Releases come only from CI: `.github/workflows/update.yml` commits new data as the next date
-  version (`tools/bump.sh`) and tags it; the tag `v<version>` runs `release.yml`.
+  version (`tools/bump.sh`) and tags it; the tag `v<version>` runs `release.yml`, which publishes
+  the GitHub release and uploads the zip to CurseForge (project 1875512, `## X-Curse-Project-ID`
+  in the toc; the token is the repository secret `CF_API_KEY`).

@@ -16,6 +16,7 @@
 ## X-License: MIT
 ## X-Category: Library
 ## X-Website: https://github.com/Danpiel/LibForeverFactions
+## X-Curse-Project-ID: 1875512
 
 LibStub\LibStub.lua
 lib.xml
