@@ -1,0 +1,82 @@
+# A version tag (v2026.12.14) runs the tests, builds LibForeverFactions-<version>.zip with the BigWigs
+# packager and publishes a GitHub release with the zip. The release notes are the "## <version>"
+# section of CHANGELOG.md.
+#
+# It also runs by workflow_dispatch on a tag: the update workflow starts it that way (a tag
+# pushed with a workflow's own token starts no workflow), and so can you, for a tag whose release
+# failed: gh workflow run release.yml --ref v2026.12.14
+#
+# CurseForge, if the library gets a project there: its ID in "## X-Curse-Project-ID" of
+# LibForeverFactions.toc and an API token of the project's author in the repository secret CF_API_KEY
+# (gh secret set CF_API_KEY --repo Danpiel/LibForeverFactions). Without either the packager skips
+# CurseForge and the run makes the GitHub release only.
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      - name: Check the version and take its release notes
+        id: version
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          if [[ $GITHUB_REF_TYPE != tag ]] || ! [[ $version =~ ^[0-9]+(\.[0-9]+)*$ ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME is not v<version>"
+            exit 1
+          fi
+          toc_version=$(tr -d '\r' < LibForeverFactions.toc | awk -F': *' '/^## Version:/ { print $2; exit }')
+          if [[ $version != "$toc_version" ]]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match ## Version: $toc_version in LibForeverFactions.toc"
+            exit 1
+          fi
+          # The section between "## <version>" and the next "## " heading, without leading blank lines.
+          tr -d '\r' < CHANGELOG.md | awk -v v="$version" '
+            /^## / { if (found) exit; found = ($2 == v); next }
+            found && (started || NF) { started = 1; print }
+          ' > RELEASE-NOTES.md
+          if ! grep -q '[^[:space:]]' RELEASE-NOTES.md; then
+            echo "::error::CHANGELOG.md has no notes under \"## $version\""
+            exit 1
+          fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Run the tests
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lua5.1
+          lua5.1 tests/run.lua enUS
+          lua5.1 tests/run.lua ruRU
+
+      - name: Package and upload
+        uses: BigWigsMods/packager@v2
+        with:
+          # -u keeps the LF line endings of the repository in the zip.
+          args: -u -n "LibForeverFactions-${{ steps.version.outputs.version }}:LibForeverFactions-${{ steps.version.outputs.version }}"
+          pandoc: false
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_KEY }}
+          GH_API_TOKEN: ${{ github.token }}
+
+      - name: Title the GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          {
+            cat RELEASE-NOTES.md
+            echo
+            echo "**Use:** embed the \`LibForeverFactions\` folder in your addon (include \`lib.xml\` after LibStub), or unpack the zip into \`World of Warcraft\\_forever_\\Interface\\AddOns\` to load it on its own. README.md has the API."
+          } > github-notes.md
+          gh release edit "$GITHUB_REF_NAME" --title "$VERSION" --notes-file github-notes.md
