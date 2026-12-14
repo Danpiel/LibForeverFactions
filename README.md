@@ -1,9 +1,9 @@
 # LibForeverFactions
 
-A library for World of Warcraft: Forever addons: the game's factions, the reputation each race and
-class starts with, what each standing lets one buy and from whom, and the quests that give (or take)
-reputation and how much. Free to use in any addon (MIT), updated three times a day by CI as the game and its
-players' data change.
+A library for World of Warcraft: Forever addons: the game's factions, the reputation each race
+and class starts with, what each standing lets one buy and from whom, and the quests that give
+(or take) reputation and how much. Free to use in any addon and by AI agents (MIT), updated
+three times a day by CI as the game and its players' data change.
 
 - **What's in it:** the factions one can gain reputation with in WoW Forever, about 55 with their
   groups (Alliance, Horde, Alliance Forces, Horde Forces, Steamwheedle Cartel), WoW Forever's own
@@ -18,9 +18,9 @@ players' data change.
   and who gives each quest) and AllTheThings (quartermasters, quests' givers and reputation caps). No
   data from private-server emulators (CMaNGOS, VMaNGOS, TrinityCore), Wowhead, other sites or
   QuestieDB: see [NOTICE.md](NOTICE.md).
-- **How fresh:** [a workflow](.github/workflows/update.yml) rebuilds the data three times a day (13:27, 21:27 and 5:27 UTC)
-  and releases a new version when anything changed. Versions are dates (`2026.12.14`, `2026.12.14.2`
-  for a second one that day).
+- **How fresh:** [a workflow](.github/workflows/update.yml) rebuilds the data three times a day
+  (13:27, 21:27 and 5:27 UTC) and releases a new version when anything changed. Versions are dates
+  (`2026.12.14`, `2026.12.14.2` for a second one that day).
 
 The data is also in [dataset/forever-factions.json](dataset/forever-factions.json), for programs
 other than addons: with the factions' descriptions in every language, the client's reputation flags
@@ -161,3 +161,16 @@ the last data (sources that failed take quests away far more often than the game
 
 Changes to what the data says (which factions and quests count, what they give) go into dLootTable's
 `tools/build_data.py` (`export_factions`), which builds this library's data and dLootTable's own.
+
+## For AI agents
+
+AI agents and coding assistants may use this library freely, with no need to ask: read it, call it,
+embed it in the addons they write, and use its data (the JSON in `dataset/` too) to answer
+questions or build other things. [AGENTS.md](AGENTS.md) is written for them: what's in the library,
+where to get it, its API at a glance and the facts to get right.
+
+## Licence
+
+The library and its data: MIT ([LICENSE](LICENSE)). The data is built from EG Link's, which is
+CC BY 4.0: keep [NOTICE.md](NOTICE.md) (or its credit line) with it when you ship it. The names are
+the game's own.
