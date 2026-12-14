@@ -21,6 +21,12 @@ three times a day by CI as the game and its players' data change.
 - **How fresh:** [a workflow](.github/workflows/update.yml) rebuilds the data three times a day
   (13:27, 21:27 and 5:27 UTC) and releases a new version when anything changed. Versions are dates
   (`2026.12.14`, `2026.12.14.2` for a second one that day).
+- **Checked against the game:** before a release, every faction, starting reputation, reward and
+  name in the data is checked against WoW Forever's own data: the client build's tables and the
+  server's hotfixes
+  ([verify_export.py](https://github.com/Danpiel/dLootTable/blob/main/tools/verify_export.py)). A
+  difference the last release didn't have stops the release, and the release notes say the check
+  passed.
 
 The data is also in [dataset/forever-factions.json](dataset/forever-factions.json), for programs
 other than addons: with the factions' descriptions in every language, the client's reputation flags
@@ -158,6 +164,15 @@ lua5.1 tests/run.lua enUS
 It stops without writing anything when a faction or more than a tenth of the quests went missing since
 the last data (sources that failed take quests away far more often than the game does);
 `--allow-loss` (the workflow's `allow_loss` input) writes it all the same, when the loss is meant.
+
+The workflow then checks the data against WoW Forever's own tables, as you can by hand:
+
+```
+python3 ../dLootTable/tools/verify_export.py factions dataset/forever-factions.json --cache ../dLootTable/cache
+```
+
+A difference the last release didn't have stops the release; the workflow's `allow_differences`
+input releases it all the same.
 
 Changes to what the data says (which factions and quests count, what they give) go into dLootTable's
 `tools/build_data.py` (`export_factions`), which builds this library's data and dLootTable's own.

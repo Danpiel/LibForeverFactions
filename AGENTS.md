@@ -23,6 +23,9 @@ data is CC BY 4.0: credit Efficient Games, https://efficient.games). The names a
   AllTheThings; a new version comes out only when the data changed. Versions are dates
   (`2026.12.14`, `2026.12.14.2` for a later one that day): `LFF.version`; `LFF.build` is the client
   build the data was made from. When several addons carry copies, the newest loaded wins.
+- Each release is checked first against WoW Forever's own data (the client build's tables and the
+  server's hotfixes): every faction, starting reputation, reward and name. A new difference stops
+  the release.
 
 ## Where to get it
 

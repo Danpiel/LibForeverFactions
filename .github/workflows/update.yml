@@ -11,6 +11,11 @@
 # does. Run it by hand from the Actions tab (Run workflow) to check now, or with another dLootTable
 # ref; "allow_loss" writes the data all the same, when the loss is meant.
 #
+# Then the data is checked against WoW Forever's own data (dLootTable's tools/verify_export.py): the
+# client build's tables and the server's hotfixes, every item, ID and name the dataset has. A
+# difference the last release didn't have stops the run before anything is committed (the report is
+# in the run's summary); "allow_differences" releases all the same. A release's notes say it passed.
+#
 # A tag pushed with the workflow's own token starts no workflow, but a workflow_dispatch does: the
 # release is started that way.
 name: Update data
@@ -25,6 +30,10 @@ on:
         default: main
       allow_loss:
         description: "Write the data even when a faction or quests went missing (a loss that's meant)"
+        type: boolean
+        default: false
+      allow_differences:
+        description: "Release even when the data differs from the game's own tables in new ways"
         type: boolean
         default: false
 
@@ -52,8 +61,8 @@ jobs:
 
       - name: Check that the build can export the factions
         run: |
-          if ! grep -q -- '--export-factions' dlt/tools/build_data.py || ! grep -q -- '--raidbots' dlt/tools/read_hotfixes.py; then
-            echo "::error::dLootTable's build (${{ inputs.dloottable_ref || 'main' }}) has no --export-factions or --raidbots: push dLootTable's tools first"
+          if ! grep -q -- '--export-factions' dlt/tools/build_data.py || ! grep -q -- '--raidbots' dlt/tools/read_hotfixes.py || ! [ -f dlt/tools/verify_export.py ]; then
+            echo "::error::dLootTable's build (${{ inputs.dloottable_ref || 'main' }}) has no --export-factions, --raidbots or tools/verify_export.py: push dLootTable's tools first"
             exit 1
           fi
 
@@ -92,6 +101,16 @@ jobs:
           # (the cache keeps only this build's tables of WoW Forever's client)
           find dlt/cache/db2 -name '*-1.*.csv' ! -name "*-${{ steps.build.outputs.build }}.csv" \
             ! -name "*-${{ steps.build.outputs.build }}-*.csv" -delete
+
+      - name: Check the data against WoW Forever's own tables
+        run: |
+          git show HEAD:dataset/forever-factions.json > "$RUNNER_TEMP/released.json" 2> /dev/null || : > "$RUNNER_TEMP/released.json"
+          status=0
+          python3 dlt/tools/verify_export.py factions dataset/forever-factions.json --cache dlt/cache \
+            --baseline "$RUNNER_TEMP/released.json" --report "$RUNNER_TEMP/verify.md" --notes "$RUNNER_TEMP/changes.md" \
+            ${{ inputs.allow_differences && '--allow-new' || '' }} || status=$?
+          if [ -f "$RUNNER_TEMP/verify.md" ]; then cat "$RUNNER_TEMP/verify.md" >> "$GITHUB_STEP_SUMMARY"; fi
+          exit $status
 
       - name: Commit, tag and start the release
         if: github.ref == 'refs/heads/main'
