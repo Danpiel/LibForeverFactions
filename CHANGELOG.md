@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.16.2
+
+- New quests that give reputation: 4.
+  - A Smokywood Pastures' Thank You! (7045)
+  - The Feast of Winter Veil (7061)
+  - The Feast of Winter Veil (7063)
+  - The Wild King Must Die (99602)
+- Checked against WoW Forever's own data (client build 1.60.1.71427 and the server's hotfixes): 55 factions, 1023 item references, 694 items, 3648 quest reputation rewards; everything matches.
+
 ## 2026.12.16
 
 - Names, places, prices and details from the game's tables and players' data updated.
