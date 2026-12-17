@@ -17,14 +17,14 @@ made when they change. README.md documents every function and the records they r
 are the library's own tables: read them, don't change them.
 ]]
 
-local MAJOR, MINOR = "LibForeverFactions-1.0", 2026121602
+local MAJOR, MINOR = "LibForeverFactions-1.0", 2026121701
 assert(LibStub, MAJOR .. " needs LibStub")
 local lib = LibStub:NewLibrary(MAJOR, MINOR)
 if not lib then
 	return
 end
 
-lib.version = "2026.12.16.2"
+lib.version = "2026.12.17"
 
 -- The data files lib.xml loads after this one fill these tables, but only while this copy is
 -- loading, which Loaded.lua ends: an older copy, or the same one, embedded in another addon and
