@@ -59797,7 +59797,20 @@
    "side": 1,
    "title": "Escape Through Stealth"
   },
+  "99600": {
+   "giver": "n278025",
+   "level": 60,
+   "min_level": 60,
+   "reputation": [
+    [
+     2765,
+     200
+    ]
+   ],
+   "title": "The Darkness Below"
+  },
   "99602": {
+   "giver": "n278025",
    "level": 60,
    "min_level": 60,
    "reputation": [

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.18
+
+- New quests that give reputation: 1.
+  - The Darkness Below (99600)
+- Checked against WoW Forever's own data (client build 1.60.1.71427 and the server's hotfixes): 55 factions, 1023 item references, 694 items, 3650 quest reputation rewards; everything matches.
+
 ## 2026.12.17
 
 - New quests that give reputation: 1.
