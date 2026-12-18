@@ -19,6 +19,15 @@ repository's `tools/make_data.py`. Each value in it comes from at least one of t
   (to check the data). Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0
   (https://creativecommons.org/licenses/by/4.0/). Changed: combined per faction and quest with the
   sources here, filtered, rounded.
+- **Chain Reaction's players** (the guild Chain Reaction, https://cr.danpiel.net): what they saw in
+  WoW Forever themselves, recorded by the addon Chain Reaction Companion
+  (https://github.com/Danpiel/ChainReactionCompanion) and gathered by CR Sidekick
+  (https://github.com/Danpiel/cr-sidekick) into the guild site's staging database, whose merged export
+  (https://cr.danpiel.net/api/gamedata/export.tar.gz) the build reads beside EG Link's: the vendors, what
+  they sell and the prices seen at each standing, who offers and takes each quest, and the reputation
+  quest turn-ins and kills paid.
+  Only WoW Forever's (its client builds and realms). Their own observations, given under the MIT
+  licence. Changed: combined with the sources here, filtered, rounded.
 - **AllTheThings**' WoW Forever database (https://github.com/ATTWoWAddon/AllTheThings,
   `.contrib/.db/forever`): the battlegrounds' quartermasters and what they sell, the quests: who gives
   them, their side, whether they repeat and the standing past which they give no reputation

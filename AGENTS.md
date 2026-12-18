@@ -19,7 +19,8 @@ data is CC BY 4.0: credit Efficient Games, https://efficient.games). The names a
   race and class starts with them, what each standing rewards (about 750 items, with quartermasters
   and prices), and the quests that give or take reputation (about 3000: amount, level, side, giver
   and where, repeatable, the standing past which they give none). Names in all eleven game languages.
-- Rebuilt by CI three times a day from the game's client tables and hotfixes, EG Link and
+- Rebuilt by CI three times a day from the game's client tables and hotfixes, EG Link,
+  Chain Reaction's players' own observations (cr.danpiel.net's game data export) and
   AllTheThings; a new version comes out only when the data changed. Versions are dates
   (`2026.12.14`, `2026.12.14.2` for a later one that day): `LFF.version`; `LFF.build` is the client
   build the data was made from. When several addons carry copies, the newest loaded wins.

@@ -15,7 +15,8 @@ three times a day by CI as the game and its players' data change.
   descriptions and the quests' titles come from the game itself).
 - **Where it comes from:** the game itself (its client tables and its server's hotfixes), EG Link
   (the quests' rewards as the server described them to players' games, what players saw vendors sell
-  and who gives each quest) and AllTheThings (quartermasters, quests' givers and reputation caps). No
+  and who gives each quest), Chain Reaction's players (vendors, quest givers, turn-ins and the
+  reputation they paid, recorded in game and gathered at cr.danpiel.net) and AllTheThings (quartermasters, quests' givers and reputation caps). No
   data from private-server emulators (CMaNGOS, VMaNGOS, TrinityCore), Wowhead, other sites or
   QuestieDB: see [NOTICE.md](NOTICE.md).
 - **How fresh:** [a workflow](.github/workflows/update.yml) rebuilds the data three times a day
