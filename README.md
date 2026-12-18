@@ -32,6 +32,18 @@ The data is also in [dataset/forever-factions.json](dataset/forever-factions.jso
 other than addons: with the factions' descriptions in every language, the client's reputation flags
 of each start and the rewards' English names and qualities.
 
+**Public API and MCP server.** The same data, always its newest release, is open to everybody at
+**[foreverdata.danpiel.net](https://foreverdata.danpiel.net)**: people, programs and AI agents, with no key
+or sign-up. It has a JSON API (search by name in every game language, a faction with its rewards, vendors and every quest that changes it, what a quest gives...),
+the whole dataset as JSON, and an MCP server for AI assistants:
+
+```
+claude mcp add --transport http forever-data https://foreverdata.danpiel.net/mcp
+```
+
+A new release reaches it within minutes. Its front page has the documentation, the limits and the credit
+line to keep.
+
 ## Using it
 
 LibForeverFactions is a [LibStub](https://www.wowace.com/projects/libstub) library. Embed it in your
@@ -183,7 +195,9 @@ Changes to what the data says (which factions and quests count, what they give) 
 AI agents and coding assistants may use this library freely, with no need to ask: read it, call it,
 embed it in the addons they write, and use its data (the JSON in `dataset/` too) to answer
 questions or build other things. [AGENTS.md](AGENTS.md) is written for them: what's in the library,
-where to get it, its API at a glance and the facts to get right.
+where to get it, its API at a glance and the facts to get right. The same data is served at
+https://foreverdata.danpiel.net too, as a JSON API and an MCP server
+(`https://foreverdata.danpiel.net/mcp`), free and with no key.
 
 ## Licence
 

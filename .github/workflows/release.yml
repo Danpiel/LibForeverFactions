@@ -112,6 +112,15 @@ jobs:
           } > github-notes.md
           gh release edit "$GITHUB_REF_NAME" --title "$VERSION" --notes-file github-notes.md
 
+      - name: Tell foreverdata.danpiel.net
+        # foreverdata.danpiel.net serves this data as a public API and MCP server. Asked here, it
+        # takes the new release now instead of at its next check, five minutes at most away: a failure changes nothing.
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: |
+          curl -fsS -m 20 -X POST https://foreverdata.danpiel.net/v1/refresh ||
+            echo "::warning::foreverdata.danpiel.net did not answer; it takes the release at its next check"
+
       - name: Say CurseForge got nothing
         if: steps.cf.outputs.refused != ''
         env:
