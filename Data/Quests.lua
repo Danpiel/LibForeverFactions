@@ -2943,7 +2943,7 @@ lib.quests = {
 	[98895] = { title = "Darkspear Islands Clash", level = 39, minLevel = 30, side = 1, giver = "n15351", reputation = { 2799, 150 } },
 	[98896] = { title = "Darkspear Islands Clash", level = 39, minLevel = 30, side = 1, repeatable = true, giver = "n15351", reputation = { 2799, 100 } },
 	[98897] = { title = "Darkspear Islands Clash", level = 49, minLevel = 40, side = 1, giver = "n15351", reputation = { 2799, 150 } },
-	[98898] = { title = "Darkspear Islands Clash", level = 49, minLevel = 40, side = 1, giver = "n15351", reputation = { 2799, 100 } },
+	[98898] = { title = "Darkspear Islands Clash", level = 49, minLevel = 40, side = 1, repeatable = true, giver = "n15351", reputation = { 2799, 100 } },
 	[98899] = { title = "Darkspear Islands Clash", level = 59, minLevel = 50, side = 1, giver = "n15351", reputation = { 2799, 150 } },
 	[98900] = { title = "Darkspear Islands Clash", level = 59, minLevel = 50, side = 1, giver = "n15351", reputation = { 2799, 100 } },
 	[98901] = { title = "Darkspear Islands Clash", level = 60, minLevel = 60, side = 1, giver = "n15351", reputation = { 2799, 150 } },

@@ -58850,6 +58850,7 @@
    "giver": "n15351",
    "level": 49,
    "min_level": 40,
+   "repeatable": true,
    "reputation": [
     [
      2799,
