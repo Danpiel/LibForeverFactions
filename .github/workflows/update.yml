@@ -83,6 +83,14 @@ jobs:
             db2-${{ steps.build.outputs.build }}-
             db2-
 
+      # (a site that doesn't answer: the build then takes the guild's data as it last was, not none)
+      - name: Keep Chain Reaction's players' data between runs
+        uses: actions/cache@v4
+        with:
+          path: dlt/cache/crdata
+          key: crdata-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: crdata-
+
       - name: Fetch the sources
         env:
           GH_TOKEN: ${{ github.token }}
