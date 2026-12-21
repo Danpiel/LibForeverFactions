@@ -2060,7 +2060,7 @@ lib.quests = {
 	[8725] = { title = "Riversong the Elder", level = 60, minLevel = 1, giver = "n15605", reputation = { 67, 50, 469, 50 } },
 	[8726] = { title = "Brightspear the Elder", level = 60, minLevel = 1, giver = "n15606", reputation = { 67, 50, 469, 50 } },
 	[8727] = { title = "Farwhisper the Elder", level = 60, minLevel = 1, giver = "n15607", reputation = { 67, 50, 469, 50 } },
-	[8746] = { title = "Metzen the Reindeer", level = 60, minLevel = 40, side = 2, giver = "n13418", reputation = { 169, 200 } },
+	[8746] = { title = "Metzen the Reindeer", level = 60, minLevel = 40, giver = "n13418", reputation = { 169, 200 } },
 	[8762] = { title = "Metzen the Reindeer", level = 60, minLevel = 40, side = 1, giver = "n13433", reputation = { 169, 200 } },
 	[8800] = { title = "Cenarion Battlegear", level = 60, minLevel = 60, giver = "n15540", reputation = { 609, 10 } },
 	[8856] = { title = "Desert Survival Kits", level = 0, minLevel = 60, repeatable = true, reputation = { 609, 50 } },

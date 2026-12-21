@@ -12,7 +12,7 @@
 ## Notes-zhCN: 为其他插件提供 WoW Forever 的阵营：初始声望、各声望等级的奖励以及提供声望的任务
 ## Notes-zhTW: 為其他插件提供 WoW Forever 的陣營：初始聲望、各聲望等級的獎勵以及提供聲望的任務
 ## Author: Danpiel
-## Version: 2026.12.21
+## Version: 2026.12.21.2
 ## X-License: MIT
 ## X-Category: Library
 ## X-Website: https://github.com/Danpiel/LibForeverFactions
