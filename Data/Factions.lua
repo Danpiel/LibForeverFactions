@@ -24,7 +24,7 @@ lib.factions = {
 		description = "An organization focused on protecting Azeroth from the threat of the Scourge.  Strongholds of the Argent Dawn can be found in the Eastern and Western Plaguelands.",
 		starts = { { races = { 1, 2, 3, 4, 5, 6, 7, 8, 95, 96 }, base = 200 } },
 		rewards = { 5, 13724, 6, 13482, 6, 1164, 6, 19203, 6, 19216, 6, 19328, 6, 19442, 6, 19446, 6, 22014, 6, 227813, 6, 227896, 7, 12698, 7, 13810, 7, 13813, 7, 19205, 7, 19217, 7, 19329, 7, 19447, 7, 22704, 7, 227895, 7, 227897, 8, 22703 },
-		vendors = { 10856, 11536 },
+		vendors = { 10856, 10857, 11536 },
 	},
 	{ -- Azeroth Commerce Authority
 		id = 2586, name = "Azeroth Commerce Authority", side = 1,
