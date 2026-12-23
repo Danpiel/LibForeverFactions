@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.23.2
+
+- New quests that give reputation: 2.
+  - Gahrron's Withering Cauldron (5227)
+  - Free Knot! (7429)
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 55 factions, 1098 item references, 694 items, 3653 quest reputation rewards; everything matches.
+
 ## 2026.12.23
 
 - Client build 1.60.1.71619 (was 1.60.1.71542).
