@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.23.3
+
+- Names, places, prices and details from the game's tables and players' data updated.
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 55 factions, 1098 item references, 694 items, 3653 quest reputation rewards; everything matches.
+
 ## 2026.12.23.2
 
 - New quests that give reputation: 2.

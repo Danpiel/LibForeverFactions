@@ -11818,7 +11818,12 @@
    ]
   },
   "247449": {
-   "name": "Sin'dorei Tome of Summoning"
+   "name": "Sin'dorei Tome of Summoning",
+   "place": [
+    1447,
+    0.595,
+    0.314
+   ]
   },
   "247473": {
    "name": "Izvi Gildfizz",
@@ -44847,6 +44852,7 @@
      8
     ]
    ],
+   "giver": "n235903",
    "level": 53,
    "min_level": 47,
    "repeatable": true,
