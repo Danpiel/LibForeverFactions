@@ -9933,8 +9933,8 @@
    "name": "Jekyll Flandring",
    "place": [
     1416,
-    0.6282,
-    0.5944
+    0.6279,
+    0.5947
    ]
   },
   "13220": {
@@ -10261,7 +10261,7 @@
    "name": "Warmaster Laggrond",
    "place": [
     1416,
-    0.6223,
+    0.6225,
     0.5905
    ]
   },
@@ -10847,16 +10847,16 @@
    "name": "Horde Warbringer",
    "place": [
     1416,
-    0.6309,
-    0.5986
+    0.6306,
+    0.5988
    ]
   },
   "15351": {
    "name": "Alliance Brigadier General",
    "place": [
-    1416,
-    0.3932,
-    0.8247
+    1417,
+    0.4575,
+    0.4582
    ]
   },
   "15395": {
@@ -13398,7 +13398,7 @@
    "place": [
     1452,
     0.5293,
-    0.4036
+    0.4037
    ]
   },
   "266881": {
@@ -13963,7 +13963,7 @@
    "name": "Rigglefuzz",
    "place": [
     1418,
-    0.4236,
+    0.4235,
     0.5297
    ]
   },
@@ -13971,8 +13971,8 @@
    "name": "Sigrun Ironhew",
    "place": [
     1418,
-    0.5383,
-    0.4344
+    0.5386,
+    0.4346
    ]
   },
   "288": {
@@ -14003,8 +14003,8 @@
    "name": "Hammertoe Grez",
    "place": [
     1418,
-    0.3771,
-    0.1098
+    0.3773,
+    0.109
    ]
   },
   "2910": {
@@ -14867,8 +14867,8 @@
    "name": "Dungar Longdrink",
    "place": [
     1453,
-    0.7128,
-    0.725
+    0.7132,
+    0.7251
    ]
   },
   "3521": {
@@ -17945,13 +17945,23 @@
    "name": "Scattered Crate"
   },
   "2868": {
-   "name": "Crumpled Map"
+   "name": "Crumpled Map",
+   "place": [
+    1418,
+    0.5309,
+    0.3382
+   ]
   },
   "287": {
    "name": "Bookie Herod's Records"
   },
   "2875": {
-   "name": "Battered Dwarven Skeleton"
+   "name": "Battered Dwarven Skeleton",
+   "place": [
+    1418,
+    0.5095,
+    0.6234
+   ]
   },
   "288": {
    "name": "Bookie Herod's Strongbox"
@@ -58813,6 +58823,7 @@
    "giver": "n15350",
    "level": 39,
    "min_level": 30,
+   "repeatable": true,
    "reputation": [
     [
      2798,
@@ -58839,6 +58850,7 @@
    "giver": "n15350",
    "level": 49,
    "min_level": 40,
+   "repeatable": true,
    "reputation": [
     [
      2798,
@@ -58945,6 +58957,7 @@
    "giver": "n15351",
    "level": 59,
    "min_level": 50,
+   "repeatable": true,
    "reputation": [
     [
      2799,
@@ -58971,6 +58984,7 @@
    "giver": "n15351",
    "level": 60,
    "min_level": 60,
+   "repeatable": true,
    "reputation": [
     [
      2799,
