@@ -9207,8 +9207,8 @@
    "name": "Jern Hornhelm",
    "place": [
     1432,
-    0.3712,
-    0.4719
+    0.3702,
+    0.469
    ]
   },
   "11053": {
@@ -9303,8 +9303,8 @@
    "name": "High Priest Rohan",
    "place": [
     1455,
-    0.264,
-    0.076
+    0.2503,
+    0.0811
    ]
   },
   "1141": {
@@ -10070,7 +10070,7 @@
    "place": [
     1432,
     0.6584,
-    0.6553
+    0.6556
    ]
   },
   "13441": {
@@ -10904,7 +10904,7 @@
    "place": [
     1432,
     0.3387,
-    0.5098
+    0.5093
    ]
   },
   "1573": {
@@ -11178,8 +11178,8 @@
    "name": "Huldar",
    "place": [
     1432,
-    0.5218,
-    0.693
+    0.521,
+    0.6928
    ]
   },
   "2058": {
@@ -14003,8 +14003,8 @@
    "name": "Hammertoe Grez",
    "place": [
     1418,
-    0.3773,
-    0.109
+    0.3778,
+    0.1081
    ]
   },
   "2910": {
@@ -14043,8 +14043,8 @@
    "name": "Historian Karnik",
    "place": [
     1455,
-    0.772,
-    0.1187
+    0.7735,
+    0.1174
    ]
   },
   "2917": {
@@ -14059,8 +14059,8 @@
    "name": "Advisor Belgrum",
    "place": [
     1455,
-    0.773,
-    0.097
+    0.7724,
+    0.1021
    ]
   },
   "2930": {
@@ -16396,7 +16396,7 @@
    "name": "Innkeeper Allison",
    "place": [
     1453,
-    0.6039,
+    0.6041,
     0.7522
    ]
   },
@@ -16484,8 +16484,8 @@
    "name": "Talvash del Kissel",
    "place": [
     1455,
-    0.364,
-    0.036
+    0.3606,
+    0.0393
    ]
   },
   "6868": {
@@ -39759,6 +39759,18 @@
    "side": 1,
    "title": "Grimand's Finest Work"
   },
+  "7649": {
+   "giver": "n14368",
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     809,
+     200
+    ]
+   ],
+   "title": "Enchanted Thorium Platemail: Volume I"
+  },
   "765": {
    "giver": "n2988",
    "level": 12,
@@ -39771,6 +39783,30 @@
    ],
    "side": 2,
    "title": "Supervisor Fizsprocket"
+  },
+  "7650": {
+   "giver": "n14368",
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     809,
+     200
+    ]
+   ],
+   "title": "Enchanted Thorium Platemail: Volume II"
+  },
+  "7651": {
+   "giver": "n14368",
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     809,
+     200
+    ]
+   ],
+   "title": "Enchanted Thorium Platemail: Volume III"
   },
   "7652": {
    "giver": "n14567",
