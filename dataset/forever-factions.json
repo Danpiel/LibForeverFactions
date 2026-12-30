@@ -59183,7 +59183,45 @@
    "side": 1,
    "title": "Theramore Advanced Care Package"
   },
+  "98916": {
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     510,
+     200
+    ]
+   ],
+   "side": 2,
+   "title": "Take Full Control"
+  },
+  "98917": {
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     2799,
+     200
+    ]
+   ],
+   "side": 1,
+   "title": "Darkspear Island Domination"
+  },
+  "98918": {
+   "giver": "n275273",
+   "level": 60,
+   "min_level": 50,
+   "reputation": [
+    [
+     2799,
+     200
+    ]
+   ],
+   "side": 1,
+   "title": "Conquering the Isles"
+  },
   "98919": {
+   "giver": "n275276",
    "level": 60,
    "min_level": 50,
    "reputation": [
@@ -59192,6 +59230,7 @@
      200
     ]
    ],
+   "side": 2,
    "title": "Conquering the Island"
   },
   "98977": {

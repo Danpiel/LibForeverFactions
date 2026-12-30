@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.30
+
+- New quests that give reputation: 3.
+  - Take Full Control (98916)
+  - Darkspear Island Domination (98917)
+  - Conquering the Isles (98918)
+- Checked against WoW Forever's own data (client build 1.60.1.71619 and the server's hotfixes): 55 factions, 1099 item references, 694 items, 3659 quest reputation rewards; everything matches.
+
 ## 2026.12.29.2
 
 - Names, places, prices and details from the game's tables and players' data updated.
